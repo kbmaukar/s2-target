@@ -1,3 +1,3 @@
 # s2-target
 
-Throwaway target for the Jōnin S2 spike: one deliberately failing test (`npm test`).
+Throwaway target for Jōnin live proofs (S2 spike, B55): one deliberately failing test (`npm test`).
